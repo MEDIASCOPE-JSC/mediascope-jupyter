@@ -2,6 +2,19 @@
 
 Список изменений в проекте Mediascope jupyter
 
+## [1.24.0] - 2026-12-29
+Добавлены примеры расчёта отчётов и работы со справочниками Monitoring API:
+
+1. _help — справка
+2. catalogs — справочники
+3. monitoring_01_category_overall — общий отчёт по категории с атрибутами списков
+4. monitoring_02_top_advertisers — топ-100 рекламодателей по рекламным бюджетам
+5. monitoring_03_brands_with_totals — отчет по брендам на ТВ и Радио с итогами
+6. monitoring_04_advertiser_by_media_carrier — отчёт по рекламодателю с детализацией по медианосителям
+7. monitoring_05_detailed_by_ad — отчёт с детализацией по рекламе
+8. monitoring_06_not_filter — отчёт с исключающим фильтром
+9. monitoring_07_tv_radio_ad_spots — отчёт с детализацией по выходам на ТВ и радио
+
 ## [1.23.1] - 2026-12-29
 Исправление ноутбука проекта Crossweb:
 
